@@ -5,20 +5,38 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 337,
-  "followers": 165,
-  "following": 433,
+  "account_age_days": 338,
+  "followers": 202,
+  "following": 681,
   "public_repos": 35,
-  "owned_stars": 44,
+  "owned_stars": 50,
   "owned_forks": 3,
   "languages": {
-    "HTML": 20,
+    "HTML": 19,
     "Python": 6,
     "Jupyter Notebook": 4,
-    "JavaScript": 2,
+    "JavaScript": 3,
     "TypeScript": 2
   },
   "recent_projects": [
+    {
+      "name": "NVIDIA-Qoder-GUISU",
+      "url": "https://github.com/ThreshoLdnnis/NVIDIA-Qoder-GUISU",
+      "description": "归塑 ReForm：AI 循环设计与制造平台的项目规划书、技术蓝图与前端交互示例。",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-28T14:46:32Z"
+    },
+    {
+      "name": "LLM-ResearchAssistant",
+      "url": "https://github.com/ThreshoLdnnis/LLM-ResearchAssistant",
+      "description": "Chinese financial document research assistant with page-grounded RAG, structured extraction and reproducible retrieval experiments",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-28T13:37:19Z"
+    },
     {
       "name": "ThreshoLdnnis",
       "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
@@ -26,16 +44,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-11-27T08:46:15Z"
-    },
-    {
-      "name": "LLM-ResearchAssistant",
-      "url": "https://github.com/ThreshoLdnnis/LLM-ResearchAssistant",
-      "description": "Chinese financial document research assistant with page-grounded RAG, structured extraction and reproducible retrieval experiments",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-26T19:00:14Z"
+      "pushed_at": "2026-11-28T08:01:55Z"
     },
     {
       "name": "QuantitativeTeamProject1",
@@ -56,15 +65,6 @@
       "pushed_at": "2026-11-25T18:12:34Z"
     },
     {
-      "name": "NVIDIA-Qoder-GUISU",
-      "url": "https://github.com/ThreshoLdnnis/NVIDIA-Qoder-GUISU",
-      "description": "归塑 ReForm：AI 循环设计与制造平台的项目规划书、技术蓝图与前端交互示例。Hack4Good 环保议题。",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-25T08:26:23Z"
-    },
-    {
       "name": "credit-risk-scoring-team",
       "url": "https://github.com/ThreshoLdnnis/credit-risk-scoring-team",
       "description": "金融进修第一期：信贷评分卡开发｜团队从零实操，统一接口、任务分工与 PR 协作，逐步完成评分卡、LightGBM、SHAP 与 Streamlit。",
@@ -74,5 +74,5 @@
       "pushed_at": "2026-11-24T02:39:56Z"
     }
   ],
-  "fetched_at": "2026-11-28T08:01:53Z"
+  "fetched_at": "2026-11-29T07:40:28Z"
 }
