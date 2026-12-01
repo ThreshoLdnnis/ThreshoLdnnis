@@ -5,10 +5,10 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 339,
-  "followers": 218,
+  "account_age_days": 340,
+  "followers": 227,
   "following": 681,
-  "public_repos": 35,
+  "public_repos": 36,
   "owned_stars": 51,
   "owned_forks": 3,
   "languages": {
@@ -20,13 +20,22 @@
   },
   "recent_projects": [
     {
-      "name": "NVIDIA-Qoder-GUISU",
-      "url": "https://github.com/ThreshoLdnnis/NVIDIA-Qoder-GUISU",
-      "description": "归塑 ReForm：AI 循环设计与制造平台的项目规划书、技术蓝图与前端交互示例。",
-      "language": "JavaScript",
-      "stars": 1,
+      "name": "Speedwell-in-the-Ruins",
+      "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
+      "description": "废墟里的婆婆纳 · AI 循环设计与智能制造平台及交互原型",
+      "language": "",
+      "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-11-29T09:26:27Z"
+      "pushed_at": "2026-12-01T16:10:58Z"
+    },
+    {
+      "name": "Quant-for-babies",
+      "url": "https://github.com/ThreshoLdnnis/Quant-for-babies",
+      "description": "零基础量化金融教程｜8 个 Notebook、5 讲研究专题、7 个交互演示，涵盖数据分析、策略回测、风险与组合，提供十语 README。 | Quant finance for beginners: 8 notebooks, 5 research lectures and 7 interactive demos covering data analysis, backtesting, risk and portfolios. README guides in 10 languages.",
+      "language": "Jupyter Notebook",
+      "stars": 9,
+      "forks": 2,
+      "pushed_at": "2026-12-01T07:00:41Z"
     },
     {
       "name": "ThreshoLdnnis",
@@ -35,7 +44,16 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-11-29T07:40:30Z"
+      "pushed_at": "2026-11-30T08:40:41Z"
+    },
+    {
+      "name": "NVIDIA-Qoder-GUISU",
+      "url": "https://github.com/ThreshoLdnnis/NVIDIA-Qoder-GUISU",
+      "description": "归塑 ReForm：AI 循环设计与制造平台的项目规划书、技术蓝图与前端交互示例。",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-29T09:26:27Z"
     },
     {
       "name": "LLM-ResearchAssistant",
@@ -54,25 +72,7 @@
       "stars": 1,
       "forks": 0,
       "pushed_at": "2026-11-26T17:17:43Z"
-    },
-    {
-      "name": "Job-Coming",
-      "url": "https://github.com/ThreshoLdnnis/Job-Coming",
-      "description": "七城（北京、上海、广州、深圳、苏州、杭州、南京）的校招和实习索引，按城市与岗位方向筛选，附招聘公告和投递入口。",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-11-25T18:12:34Z"
-    },
-    {
-      "name": "credit-risk-scoring-team",
-      "url": "https://github.com/ThreshoLdnnis/credit-risk-scoring-team",
-      "description": "金融进修第一期：信贷评分卡开发｜团队从零实操，统一接口、任务分工与 PR 协作，逐步完成评分卡、LightGBM、SHAP 与 Streamlit。",
-      "language": "Python",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-11-24T02:39:56Z"
     }
   ],
-  "fetched_at": "2026-11-30T08:40:40Z"
+  "fetched_at": "2026-12-01T16:15:34Z"
 }
