@@ -1,15 +1,15 @@
 {
   "login": "ThreshoLdnnis",
   "name": "Mofarigano",
-  "bio": "CS @ Tsinghua Shenzhen\r\n\r\nAI Founder & Builder\r\nFormer Quant @ Two Sigma \r\nFormer HR Intern @ Alibaba\r\n\r\nBuilding AI products from idea to production.\r\nIntere",
+  "bio": "Tsinghua Shenzhen\r\nAI Founder & Builder\r\nFormer Quant @ Two Sigma \r\nFormer HR Intern @ Alibaba\r\n\r\nBuilding AI products from idea to production.\r\nIntere",
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 344,
-  "followers": 254,
-  "following": 759,
+  "account_age_days": 345,
+  "followers": 258,
+  "following": 761,
   "public_repos": 40,
-  "owned_stars": 60,
+  "owned_stars": 58,
   "owned_forks": 3,
   "languages": {
     "HTML": 21,
@@ -20,22 +20,31 @@
   },
   "recent_projects": [
     {
+      "name": "Dreamhole",
+      "url": "https://github.com/ThreshoLdnnis/Dreamhole",
+      "description": "青春余影 · Dreamcore school memories in a walkable 3D art gallery",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-06T07:44:48Z"
+    },
+    {
       "name": "LLM-ResearchAssistant",
       "url": "https://github.com/ThreshoLdnnis/LLM-ResearchAssistant",
       "description": "Chinese financial document research assistant with page-grounded RAG, structured extraction and reproducible retrieval experiments",
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-05T07:58:23Z"
+      "pushed_at": "2026-12-05T10:19:00Z"
     },
     {
-      "name": "MyBlog",
-      "url": "https://github.com/ThreshoLdnnis/MyBlog",
-      "description": "Mofarigano’s personal journal ",
-      "language": "HTML",
-      "stars": 3,
+      "name": "ThreshoLdnnis",
+      "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
+      "description": "Terminal-style profile · ASCII portrait and automatically refreshed public GitHub stats",
+      "language": "Python",
+      "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-05T07:12:12Z"
+      "pushed_at": "2026-12-05T08:00:09Z"
     },
     {
       "name": "Speedwell-in-the-Ruins",
@@ -45,15 +54,6 @@
       "stars": 2,
       "forks": 0,
       "pushed_at": "2026-12-04T02:49:44Z"
-    },
-    {
-      "name": "ThreshoLdnnis",
-      "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
-      "description": "Terminal-style profile · ASCII portrait and automatically refreshed public GitHub stats",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-04T01:12:32Z"
     },
     {
       "name": "WebDesign12-Street",
@@ -74,5 +74,5 @@
       "pushed_at": "2026-12-02T09:52:15Z"
     }
   ],
-  "fetched_at": "2026-12-05T08:00:08Z"
+  "fetched_at": "2026-12-06T07:47:14Z"
 }
