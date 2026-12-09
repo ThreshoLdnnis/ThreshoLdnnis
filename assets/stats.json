@@ -8,8 +8,8 @@
   "account_age_days": 348,
   "followers": 267,
   "following": 761,
-  "public_repos": 42,
-  "owned_stars": 100,
+  "public_repos": 44,
+  "owned_stars": 101,
   "owned_forks": 4,
   "languages": {
     "HTML": 22,
@@ -26,7 +26,16 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-08T11:00:01Z"
+      "pushed_at": "2026-12-09T15:36:42Z"
+    },
+    {
+      "name": "Quant-for-babies",
+      "url": "https://github.com/ThreshoLdnnis/Quant-for-babies",
+      "description": "零基础量化金融教程",
+      "language": "Jupyter Notebook",
+      "stars": 12,
+      "forks": 2,
+      "pushed_at": "2026-12-09T14:15:15Z"
     },
     {
       "name": "Chances",
@@ -63,16 +72,7 @@
       "stars": 2,
       "forks": 0,
       "pushed_at": "2026-12-05T10:19:00Z"
-    },
-    {
-      "name": "Speedwell-in-the-Ruins",
-      "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
-      "description": "废墟里的婆婆纳 · AI 循环设计与智能制造平台及交互原型",
-      "language": "JavaScript",
-      "stars": 3,
-      "forks": 1,
-      "pushed_at": "2026-12-04T02:49:44Z"
     }
   ],
-  "fetched_at": "2026-12-09T11:40:32Z"
+  "fetched_at": "2026-12-09T15:36:54Z"
 }
