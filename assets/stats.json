@@ -5,9 +5,9 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 349,
+  "account_age_days": 350,
   "followers": 270,
-  "following": 763,
+  "following": 764,
   "public_repos": 45,
   "owned_stars": 102,
   "owned_forks": 4,
@@ -20,6 +20,15 @@
   },
   "recent_projects": [
     {
+      "name": "ThreshoLdnnis",
+      "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
+      "description": "Terminal-style profile · ASCII portrait and automatically refreshed public GitHub stats",
+      "language": "Python",
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-12-10T14:35:13Z"
+    },
+    {
       "name": "ZhiNian",
       "url": "https://github.com/ThreshoLdnnis/ZhiNian",
       "description": "",
@@ -27,15 +36,6 @@
       "stars": 1,
       "forks": 0,
       "pushed_at": "2026-12-10T10:00:21Z"
-    },
-    {
-      "name": "ThreshoLdnnis",
-      "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
-      "description": "Terminal-style profile · ASCII portrait and automatically refreshed public GitHub stats",
-      "language": "Python",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-09T15:36:56Z"
     },
     {
       "name": "Quant-for-babies",
@@ -74,5 +74,5 @@
       "pushed_at": "2026-12-06T07:44:48Z"
     }
   ],
-  "fetched_at": "2026-12-10T14:35:11Z"
+  "fetched_at": "2026-12-11T15:22:35Z"
 }
