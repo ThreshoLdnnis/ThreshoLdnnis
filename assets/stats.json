@@ -5,20 +5,29 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 352,
-  "followers": 278,
-  "following": 764,
-  "public_repos": 45,
-  "owned_stars": 102,
+  "account_age_days": 353,
+  "followers": 280,
+  "following": 763,
+  "public_repos": 46,
+  "owned_stars": 104,
   "owned_forks": 4,
   "languages": {
     "HTML": 23,
     "Python": 6,
     "JavaScript": 5,
-    "Jupyter Notebook": 4,
+    "Jupyter Notebook": 5,
     "TypeScript": 2
   },
   "recent_projects": [
+    {
+      "name": "svm-wine-quality-analysis",
+      "url": "https://github.com/ThreshoLdnnis/svm-wine-quality-analysis",
+      "description": "支持向量机（SVM） —— UCI 红酒品质二分类、核函数对比、GridSearchCV 调参热力图与对偶稀疏性分析",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-14T07:13:57Z"
+    },
     {
       "name": "Speedwell-in-the-Ruins",
       "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
@@ -26,7 +35,7 @@
       "language": "JavaScript",
       "stars": 3,
       "forks": 1,
-      "pushed_at": "2026-12-13T05:59:50Z"
+      "pushed_at": "2026-12-13T22:16:14Z"
     },
     {
       "name": "ThreshoLdnnis",
@@ -35,7 +44,7 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-12T14:54:52Z"
+      "pushed_at": "2026-12-13T13:35:46Z"
     },
     {
       "name": "ZhiNian",
@@ -63,16 +72,7 @@
       "stars": 1,
       "forks": 0,
       "pushed_at": "2026-12-07T15:09:00Z"
-    },
-    {
-      "name": "Eyes-Of-Abyss",
-      "url": "https://github.com/ThreshoLdnnis/Eyes-Of-Abyss",
-      "description": "深渊之眸 · ASCII 眼睛开场、流体字效与巴洛克海报画廊",
-      "language": "HTML",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-06T08:38:53Z"
     }
   ],
-  "fetched_at": "2026-12-13T13:35:44Z"
+  "fetched_at": "2026-12-14T14:28:54Z"
 }
