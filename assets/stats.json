@@ -5,11 +5,11 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 355,
-  "followers": 280,
+  "account_age_days": 356,
+  "followers": 282,
   "following": 764,
   "public_repos": 48,
-  "owned_stars": 110,
+  "owned_stars": 111,
   "owned_forks": 4,
   "languages": {
     "HTML": 23,
@@ -26,7 +26,7 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-16T11:48:26Z"
+      "pushed_at": "2026-12-17T06:05:46Z"
     },
     {
       "name": "mnist-cnn-from-scratch",
@@ -51,7 +51,7 @@
       "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
       "description": "废墟里的婆婆纳 · AI 循环设计与智能制造平台及交互原型",
       "language": "JavaScript",
-      "stars": 3,
+      "stars": 4,
       "forks": 1,
       "pushed_at": "2026-12-13T22:16:14Z"
     },
@@ -74,5 +74,5 @@
       "pushed_at": "2026-12-10T10:00:21Z"
     }
   ],
-  "fetched_at": "2026-12-17T06:05:45Z"
+  "fetched_at": "2026-12-18T05:36:07Z"
 }
