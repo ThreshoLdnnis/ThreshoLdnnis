@@ -5,8 +5,8 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 357,
-  "followers": 285,
+  "account_age_days": 358,
+  "followers": 290,
   "following": 764,
   "public_repos": 48,
   "owned_stars": 111,
@@ -26,7 +26,7 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-18T05:36:09Z"
+      "pushed_at": "2026-12-19T05:26:43Z"
     },
     {
       "name": "mnist-cnn-from-scratch",
@@ -74,5 +74,5 @@
       "pushed_at": "2026-12-10T10:00:21Z"
     }
   ],
-  "fetched_at": "2026-12-19T05:26:41Z"
+  "fetched_at": "2026-12-20T05:16:14Z"
 }
