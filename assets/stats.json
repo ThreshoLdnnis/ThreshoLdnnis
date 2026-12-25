@@ -5,20 +5,47 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 362,
-  "followers": 292,
+  "account_age_days": 363,
+  "followers": 293,
   "following": 760,
-  "public_repos": 48,
+  "public_repos": 49,
   "owned_stars": 111,
   "owned_forks": 4,
   "languages": {
     "HTML": 23,
+    "JavaScript": 7,
     "Python": 7,
-    "JavaScript": 6,
     "Jupyter Notebook": 5,
     "TypeScript": 2
   },
   "recent_projects": [
+    {
+      "name": "XmasNote",
+      "url": "https://github.com/ThreshoLdnnis/XmasNote",
+      "description": "A living Christmas scrapbook. Eight December spreads, nine motion photographs and a little tabby made with Three.js.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-24T18:07:20Z"
+    },
+    {
+      "name": "PopoNa",
+      "url": "https://github.com/ThreshoLdnnis/PopoNa",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-12-24T13:57:17Z"
+    },
+    {
+      "name": "Speedwell-in-the-Ruins",
+      "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
+      "description": "废墟里的婆婆纳 · AI 循环设计与智能制造平台及交互原型",
+      "language": "JavaScript",
+      "stars": 4,
+      "forks": 1,
+      "pushed_at": "2026-12-24T08:42:37Z"
+    },
     {
       "name": "ThreshoLdnnis",
       "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
@@ -26,7 +53,7 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-23T06:14:25Z"
+      "pushed_at": "2026-12-24T06:21:57Z"
     },
     {
       "name": "mnist-cnn-from-scratch",
@@ -45,34 +72,7 @@
       "stars": 2,
       "forks": 0,
       "pushed_at": "2026-12-14T07:13:57Z"
-    },
-    {
-      "name": "Speedwell-in-the-Ruins",
-      "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
-      "description": "废墟里的婆婆纳 · AI 循环设计与智能制造平台及交互原型",
-      "language": "JavaScript",
-      "stars": 4,
-      "forks": 1,
-      "pushed_at": "2026-12-13T22:16:14Z"
-    },
-    {
-      "name": "PopoNa",
-      "url": "https://github.com/ThreshoLdnnis/PopoNa",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-13T22:15:29Z"
-    },
-    {
-      "name": "ZhiNian",
-      "url": "https://github.com/ThreshoLdnnis/ZhiNian",
-      "description": "",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-10T10:00:21Z"
     }
   ],
-  "fetched_at": "2026-12-24T06:21:55Z"
+  "fetched_at": "2026-12-25T06:24:01Z"
 }
