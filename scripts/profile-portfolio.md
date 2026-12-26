@@ -47,6 +47,39 @@ I’m the **team lead and research mentor** for the five projects below. I set t
 
 </details>
 
+### Interaction Design Portfolio
+
+A collection of my interactive websites, product prototypes, and visual experiments, bringing together all **26 projects** in my [Interaction Design list](https://github.com/stars/ThreshoLdnnis/lists/%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1).
+
+| Repository | Introduction |
+| :--- | :--- |
+| **[White-Collar-Workers](https://github.com/ThreshoLdnnis/White-Collar-Workers)** | A cinematic portfolio that moves from an office desk into a laptop screen. It combines HTML, SVG, WebGL, and video to turn navigation into a continuous camera transition. |
+| **[Milkshake-Workshop](https://github.com/ThreshoLdnnis/Milkshake-Workshop)** | An interactive milkshake workshop with three flavors and seven preparation steps. Layered ingredient animations and 21 video clips let visitors follow the making process one action at a time. |
+| **[XmasNote](https://github.com/ThreshoLdnnis/XmasNote)** | A living Christmas scrapbook with eight December spreads and nine motion photographs. A small Three.js tabby adds a playful companion to the browsing experience. |
+| **[Chances](https://github.com/ThreshoLdnnis/Chances)** | A student opportunities directory for discovering events, internships, jobs, and team projects. Filters, bookmarks, and randomized card packs support both focused searching and exploratory browsing. |
+| **[Eyes-Of-Abyss](https://github.com/ThreshoLdnnis/Eyes-Of-Abyss)** | An experimental art interface that opens with ASCII eyes and fluid typography. Its Baroque poster gallery explores how text, imagery, and motion can build a theatrical visual identity. |
+| **[Dreamhole](https://github.com/ThreshoLdnnis/Dreamhole)** | A walkable 3D gallery inspired by dreamcore school memories. Visitors explore the work spatially, turning a collection of images into an immersive environment. |
+| **[WebDesign12-Street](https://github.com/ThreshoLdnnis/WebDesign12-Street)** | A scrolling journey through an old Shanghai streetscape. Shikumen curtain reveals and Chinese neon signs that illuminate with scrolling connect page movement to the unfolding scene. |
+| **[WebDesign14-Heytea](https://github.com/ThreshoLdnnis/WebDesign14-Heytea)** | A HEYTEA product-presentation study built around four full-screen drink scenes. Layered motion and carousel transitions give each product a distinct visual moment. |
+| **[WebDesign13-MilkTea](https://github.com/ThreshoLdnnis/WebDesign13-MilkTea)** | A single-file WebGL landing page that turns milk tea into a playful interaction. Visitors can punch a seal, move through liquid scroll transitions, and explore interactive boba toppings. |
+| **[MovingSpider](https://github.com/ThreshoLdnnis/MovingSpider)** | An interactive curiosity cabinet with a photo-rigged jumping spider, living silk, and 18 collectible objects. Three texture themes give the same collection different visual atmospheres. |
+| **[WebDesign11-Books](https://github.com/ThreshoLdnnis/WebDesign11-Books)** | Plinth / Shared Interiors presents architectural books as an interactive atlas. A drifting 3D book ribbon, shelf browsing, and cinematic reading transitions connect discovery with focused reading. |
+| **[WebDesign8-Rider](https://github.com/ThreshoLdnnis/WebDesign8-Rider)** | A character-led hero experiment with a canvas brush-reveal interaction. Pointer gestures uncover the layered rider composition and make the visitor part of its visual presentation. |
+| **[Music-of-Love](https://github.com/ThreshoLdnnis/Music-of-Love)** | A personal music interface organized around tactile 3D discs and paper-like reading pages. Local audio-player controls connect the visual collection with user-provided playback. |
+| **[WebDesign10-PhotoBall](https://github.com/ThreshoLdnnis/WebDesign10-PhotoBall)** | Orbit transforms a photo collection into an interactive 3D image sphere. Its spatial layout offers an alternative to a conventional flat image grid. |
+| **[WebDesign9-PageToCode](https://github.com/ThreshoLdnnis/WebDesign9-PageToCode)** | A Distill-inspired interface recreation study built with HTML, CSS, and JavaScript. Particle scanning and a dark code-editor transition visualize the movement from a webpage to code. |
+| **[ReadingCorner](https://github.com/ThreshoLdnnis/ReadingCorner)** | A personal 3D reading corner containing 51 books. Categories, list editing, and import/export tools make the collection both a visual space and a locally managed library. |
+| **[WebDesign6-RoninX](https://github.com/ThreshoLdnnis/WebDesign6-RoninX)** | Cyber Ronin / Neural Edges places a character hero in a purple starfield. Bilingual controls and a cursor-driven spotlight reveal combine cinematic atmosphere with direct interaction. |
+| **[WebDesign7-ZFY01](https://github.com/ThreshoLdnnis/WebDesign7-ZFY01)** | A responsive robot hero page centered on the ZFY 01 character. Spotlight reveals and large-scale typography establish a clear visual focus across screen sizes. |
+| **[WebDesign5-PersonalWeb](https://github.com/ThreshoLdnnis/WebDesign5-PersonalWeb)** | My Mofarigano personal portfolio connects product design, research, and creative development. Editorial motion shapes how visitors move through the work and its supporting stories. |
+| **[WebDesign3-LifeMap](https://github.com/ThreshoLdnnis/WebDesign3-LifeMap)** | A pair of interactive map experiences: Halden Stories for climate storytelling and a personal travel map spanning 41 locations. Both use geography as an entry point for exploring stories. |
+| **[WebDesign4-Homepage](https://github.com/ThreshoLdnnis/WebDesign4-Homepage)** | A single-file Timofey profile with a responsive Bento layout. Coordinated microinteractions bring movement to a compact presentation of personal information and work. |
+| **[WebDesign2-MeowStar](https://github.com/ThreshoLdnnis/WebDesign2-MeowStar)** | Daydream / MeowStar turns a cat profile into a digital identity card. 3D rotation and click-to-enlarge viewing add playful ways to explore its details. |
+| **[Taptap-NFC-ID-Card](https://github.com/ThreshoLdnnis/Taptap-NFC-ID-Card)** | A promotional website for the TAP digital business-card workshop. Card previews, simulated NFC interactions, and a drawing-and-guessing game make the event experience interactive. |
+| **[WebDesign1-Artist](https://github.com/ThreshoLdnnis/WebDesign1-Artist)** · Private | An artist-themed personal website included in this collection. The repository is private and requires access permission. |
+| **[Cook-Idea](https://github.com/ThreshoLdnnis/Cook-Idea)** | CookIdea turns brainstorming into a cooking-inspired 3D workspace. Users drag skills, goals, and constraints together as ingredients; the current prototype generates ideas through local rules and templates. |
+| **[design-library](https://github.com/ThreshoLdnnis/design-library)** | A beginner-friendly UI design collection with prompts, previews, and DIY customization guides. It connects visual examples with practical instructions for adapting an interface. |
+
 ### Tools & Practice
 
 | Workflow | Tools and methods | How I use them |
