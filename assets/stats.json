@@ -5,14 +5,14 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 364,
-  "followers": 292,
+  "account_age_days": 365,
+  "followers": 291,
   "following": 760,
-  "public_repos": 49,
-  "owned_stars": 111,
+  "public_repos": 51,
+  "owned_stars": 115,
   "owned_forks": 4,
   "languages": {
-    "HTML": 23,
+    "HTML": 25,
     "JavaScript": 7,
     "Python": 7,
     "Jupyter Notebook": 5,
@@ -26,16 +26,34 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-25T06:24:03Z"
+      "pushed_at": "2026-12-26T23:33:52Z"
+    },
+    {
+      "name": "White-Collar-Workers",
+      "url": "https://github.com/ThreshoLdnnis/White-Collar-Workers",
+      "description": "Timofey 的交互作品集与中文制作教程。用原生 HTML、SVG、WebGL 和视频实现从办公桌到笔记本屏幕的镜头转场。",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-26T22:50:49Z"
+    },
+    {
+      "name": "Milkshake-Workshop",
+      "url": "https://github.com/ThreshoLdnnis/Milkshake-Workshop",
+      "description": "奶昔手作工坊 🥑 三款口味、七步互动。用原生 HTML、CSS、JavaScript 和 21 段视频实现分层加料，附中文设计与动画制作教程。",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-26T22:49:28Z"
     },
     {
       "name": "XmasNote",
       "url": "https://github.com/ThreshoLdnnis/XmasNote",
       "description": "A living Christmas scrapbook. Eight December spreads, nine motion photographs and a little tabby made with Three.js.",
       "language": "JavaScript",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-24T18:07:20Z"
+      "pushed_at": "2026-12-26T21:44:18Z"
     },
     {
       "name": "PopoNa",
@@ -54,25 +72,7 @@
       "stars": 4,
       "forks": 1,
       "pushed_at": "2026-12-24T08:42:37Z"
-    },
-    {
-      "name": "mnist-cnn-from-scratch",
-      "url": "https://github.com/ThreshoLdnnis/mnist-cnn-from-scratch",
-      "description": "A compact PyTorch CNN for MNIST digit recognition with reproducible CPU training and evaluation.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-21T06:34:37Z"
-    },
-    {
-      "name": "svm-wine-quality-analysis",
-      "url": "https://github.com/ThreshoLdnnis/svm-wine-quality-analysis",
-      "description": "支持向量机（SVM） —— UCI 红酒品质二分类、核函数对比、GridSearchCV 调参热力图与对偶稀疏性分析",
-      "language": "Jupyter Notebook",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-14T07:13:57Z"
     }
   ],
-  "fetched_at": "2026-12-26T06:11:10Z"
+  "fetched_at": "2026-12-26T23:34:10Z"
 }
