@@ -8,17 +8,26 @@
   "account_age_days": 365,
   "followers": 291,
   "following": 760,
-  "public_repos": 51,
-  "owned_stars": 115,
+  "public_repos": 52,
+  "owned_stars": 116,
   "owned_forks": 4,
   "languages": {
     "HTML": 25,
-    "JavaScript": 7,
+    "JavaScript": 8,
     "Python": 7,
     "Jupyter Notebook": 5,
     "TypeScript": 2
   },
   "recent_projects": [
+    {
+      "name": "Grindelwald",
+      "url": "https://github.com/ThreshoLdnnis/Grindelwald",
+      "description": "格林德沃酒馆 · 用 Three.js 搭建的日咖夜酒空间。沿街进店，切换日夜，近看拉花、冰球与花束。附中文设计与开发教程、手绘菜单和可离线运行的单文件网页。",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-27T00:01:04Z"
+    },
     {
       "name": "ThreshoLdnnis",
       "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
@@ -26,7 +35,7 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-26T23:36:51Z"
+      "pushed_at": "2026-12-26T23:37:10Z"
     },
     {
       "name": "White-Collar-Workers",
@@ -63,16 +72,7 @@
       "stars": 2,
       "forks": 0,
       "pushed_at": "2026-12-24T13:57:17Z"
-    },
-    {
-      "name": "Speedwell-in-the-Ruins",
-      "url": "https://github.com/ThreshoLdnnis/Speedwell-in-the-Ruins",
-      "description": "废墟里的婆婆纳 · AI 循环设计与智能制造平台及交互原型",
-      "language": "JavaScript",
-      "stars": 4,
-      "forks": 1,
-      "pushed_at": "2026-12-24T08:42:37Z"
     }
   ],
-  "fetched_at": "2026-12-26T23:37:09Z"
+  "fetched_at": "2026-12-27T05:58:28Z"
 }
