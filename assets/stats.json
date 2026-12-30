@@ -6,73 +6,73 @@
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
   "account_age_days": 368,
-  "followers": 294,
+  "followers": 295,
   "following": 760,
-  "public_repos": 56,
-  "owned_stars": 122,
+  "public_repos": 62,
+  "owned_stars": 128,
   "owned_forks": 4,
   "languages": {
-    "HTML": 27,
-    "JavaScript": 9,
-    "Python": 7,
+    "HTML": 29,
+    "JavaScript": 11,
+    "Python": 8,
     "Jupyter Notebook": 5,
-    "TypeScript": 3
+    "TypeScript": 4
   },
   "recent_projects": [
     {
-      "name": "ThreshoLdnnis",
-      "url": "https://github.com/ThreshoLdnnis/ThreshoLdnnis",
-      "description": "Terminal-style profile · ASCII portrait and automatically refreshed public GitHub stats",
-      "language": "Python",
-      "stars": 2,
+      "name": "Mira-Live2D-Studio",
+      "url": "https://github.com/ThreshoLdnnis/Mira-Live2D-Studio",
+      "description": "白羽 Shiro · 离线 Live2D 风格交互工作台 | Canvas 2D avatar with gaze, hair physics, lip sync and 41 editable art layers.",
+      "language": "JavaScript",
+      "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-28T06:54:50Z"
+      "pushed_at": "2026-12-29T12:46:54Z"
     },
     {
-      "name": "Tokyo-Nocturne",
-      "url": "https://github.com/ThreshoLdnnis/Tokyo-Nocturne",
-      "description": "A scroll-driven Tokyo night ride in one HTML file. WebCodecs scrubbing, kinetic type and a diagonal film transition. Includes a Chinese design walkthrough.",
+      "name": "ANSAE",
+      "url": "https://github.com/ThreshoLdnnis/ANSAE",
+      "description": "A drift past four ringed worlds. An offline, single-file Three.js flight with procedural starfields, nebulae and a custom display typeface.",
       "language": "HTML",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-27T17:09:22Z"
+      "pushed_at": "2026-12-29T12:42:02Z"
     },
     {
-      "name": "Legion-VPN",
-      "url": "https://github.com/ThreshoLdnnis/Legion-VPN",
-      "description": "A cinematic React landing page with synchronized video refraction, animated glass cards and a Chinese design guide.",
+      "name": "Vespera",
+      "url": "https://github.com/ThreshoLdnnis/Vespera",
+      "description": "Scroll-driven 3D jewellery experience. A midnight snake becomes a platinum cuff. Built with Three.js and GLSL.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-29T12:41:35Z"
+    },
+    {
+      "name": "Chrome-Riot",
+      "url": "https://github.com/ThreshoLdnnis/Chrome-Riot",
+      "description": "A scroll-driven digital poster with chrome sculptures, pixel typography and sticker trails. React, TypeScript, Tailwind CSS v4 and HLS.js.",
       "language": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-27T17:08:48Z"
+      "pushed_at": "2026-12-29T12:41:16Z"
     },
     {
-      "name": "Norden-Ice-Hall",
-      "url": "https://github.com/ThreshoLdnnis/Norden-Ice-Hall",
-      "description": "Norden Ice Hall · Real-time 3D hockey seat selection, from the snowy arena to the view from 11,580 seats. Three.js r170 / WebGL 2 · 中文设计与素材详解",
-      "language": "JavaScript",
+      "name": "WDBC-Diagnosis-Lab",
+      "url": "https://github.com/ThreshoLdnnis/WDBC-Diagnosis-Lab",
+      "description": "可解释的乳腺肿块良恶性判别实验。对比三种模型，复现训练、阈值选择、单例解释与嵌套交叉验证。",
+      "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-27T17:08:43Z"
+      "pushed_at": "2026-12-29T12:40:34Z"
     },
     {
-      "name": "Extra-Turn-Club",
-      "url": "https://github.com/ThreshoLdnnis/Extra-Turn-Club",
-      "description": "Player One — a scroll-driven fashion campaign and interactive lookbook. WebGL, inline CSS and vanilla JavaScript in one offline-ready HTML file.",
+      "name": "Nomi-AI-Agent",
+      "url": "https://github.com/ThreshoLdnnis/Nomi-AI-Agent",
+      "description": "Nomi AI Agent · 扫描线小猫、像素字形与等宽排版组成的单文件响应式首屏 | HTML, CSS & vanilla JavaScript",
       "language": "HTML",
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-27T17:05:57Z"
-    },
-    {
-      "name": "Grindelwald",
-      "url": "https://github.com/ThreshoLdnnis/Grindelwald",
-      "description": "格林德沃酒馆 · 用 Three.js 搭建的日咖夜酒空间。沿街进店，切换日夜，近看拉花、冰球与花束。附中文设计与开发教程、手绘菜单和可离线运行的单文件网页。",
-      "language": "JavaScript",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-27T00:01:04Z"
+      "pushed_at": "2026-12-29T12:39:57Z"
     }
   ],
-  "fetched_at": "2026-12-29T07:22:39Z"
+  "fetched_at": "2026-12-30T06:47:53Z"
 }
