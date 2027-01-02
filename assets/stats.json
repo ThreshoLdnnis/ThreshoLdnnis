@@ -5,11 +5,11 @@
   "blog": "",
   "avatar_url": "https://avatars.githubusercontent.com/u/251559955?v=4",
   "created_at": "2025-12-26T07:18:32Z",
-  "account_age_days": 370,
-  "followers": 297,
+  "account_age_days": 371,
+  "followers": 300,
   "following": 760,
   "public_repos": 63,
-  "owned_stars": 130,
+  "owned_stars": 131,
   "owned_forks": 4,
   "languages": {
     "HTML": 30,
@@ -26,14 +26,14 @@
       "language": "Python",
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-31T06:47:26Z"
+      "pushed_at": "2027-01-01T07:12:52Z"
     },
     {
       "name": "3D-Character",
       "url": "https://github.com/ThreshoLdnnis/3D-Character",
       "description": "银发樱粉 · 从原画到可交互的 3D 角色。含离线 HTML 预览、表情与动作、建模练习和制作记录。",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "pushed_at": "2026-12-30T10:54:35Z"
     },
@@ -74,5 +74,5 @@
       "pushed_at": "2026-12-29T12:42:02Z"
     }
   ],
-  "fetched_at": "2027-01-01T07:12:50Z"
+  "fetched_at": "2027-01-02T06:43:52Z"
 }
